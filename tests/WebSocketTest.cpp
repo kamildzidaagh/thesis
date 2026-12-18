@@ -4,8 +4,8 @@
 const std::string mask(4, '\0');
 
 TEST(WebSocketTest, ShortFrame) {
-    std::string expected("\x81\x83\x01\x02\x03\x04\x60\x60\x60", 9);
-    EXPECT_EQ(expected, WebSocket::makeFrame("abc", "\x01\x02\x03\x04"));
+    std::string expected("\x81\x85\x37\xfa\x21\x3d\x7f\x9f\x4d\x51\x58", 11);
+    EXPECT_EQ(expected, WebSocket::makeFrame("Hello", "\x37\xfa\x21\x3d"));
 }
 
 TEST(WebSocketTest, TwoByteLength) {
