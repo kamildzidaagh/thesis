@@ -65,7 +65,7 @@ def main():
             half_width = 1.96*se*to_usd
             bid_usd = (ticker['best_bid_price'] or 0)*btc_index
             ask_usd = (ticker['best_ask_price'] or 0)*btc_index
-            print(f'BTC {btc_index:,.0f}   ours {mc_usd:,.0f} +/- {half_width:,.0f}   Deribit {(bid_usd+ask_usd)/2:,.0f} USD', flush=True)
+            print(f'BTC {btc_index:,.0f}   ours {mc_usd:,.0f} USD +/- {half_width:,.0f} USD   Deribit {(bid_usd+ask_usd)/2:,.0f} USD', flush=True)
 
 
 if __name__ == '__main__':
